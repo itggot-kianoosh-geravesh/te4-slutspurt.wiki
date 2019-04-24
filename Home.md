@@ -1,3 +1,2 @@
-Welcome to the te4-slutspurt wiki!
-
+## Lista:
 [Wed 24 Apr](Wed_24_Apr)
