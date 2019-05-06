@@ -1,0 +1,1 @@
+Jag har skrivit mitt CV och förberett mig inför arbetsintervjun. Mår mycket bättre fysisk så jag kommer börja jobba hårdare framöver.
