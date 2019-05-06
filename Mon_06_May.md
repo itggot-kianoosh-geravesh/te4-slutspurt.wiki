@@ -1,4 +1,4 @@
 - Jag har haft min första körlektion och arbetsintervju hos endian och det gick bra med båda två. Jag skulle träffa Alex efter intervjun för att jobba på examensarbetet men han hade redan stickat hemma.
-- Jag fick lite feedback för att förbättra mitt CV.
-- -
-- -
+- Jag fick lite feedback för att förbättra mitt 
+- \-
+- \-
