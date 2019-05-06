@@ -1,0 +1,1 @@
+Skadade mig på en basket match. Kunde inte röra min vänstra axel och det det förhindrade mig från att kunna skriva på tangentbord. 😞
