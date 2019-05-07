@@ -1,0 +1,4 @@
+- Jag fick kunna planera examensarbetet lite mer med hjälp av Fredrik. Han svarade på mina andra frågor gällande slutspurt och det känns som att jag har fått ett bättre blick på hur jag ska fortsätta med projektet. Jag läste lite mer om xss och sql-injection på [owasp.org](https://www.owasp.org)
+- Jag förstår nu vad uppgiften menar med "ren sql" men samtidigt förstår jag inte riktigt varför jag har fått det för att jag har jobbat mycket med sql i mitt gymnasiearbete förra året. Jag har lärt mig mer om xss och sql-injection som sagt, men det känns som att jag behöver ändå läsa lite mer på för att förstå cross site scripting lite bättre.
+- Min stora fråga nu är hur projektet eller databasen ska se ut och vad för funktioner ska hemsidan ha.
+- XSS
