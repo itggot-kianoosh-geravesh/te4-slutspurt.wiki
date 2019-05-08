@@ -1,4 +1,4 @@
 - Jag började dagen med att jobba på examensarbetet. Sedan fortsatt jag med slutspurt och jag kom så långt att jag fixade npm-watch till backenden så att jag sliper köra om koden efter varje förändring, skapade både databas och users tabell i postgres och fick kunna få datan och visualisera det med hjälp av [ph](npmjs.com/package/pg).
 - Har lärt mig mer om postgres.
 - Har inte riktigt några funderingar kring arbetet idag.
-- Inte ändrat sedan [igår](Tue_08_May).
+- Inte ändrat sedan [igår](Tue_07_May).
