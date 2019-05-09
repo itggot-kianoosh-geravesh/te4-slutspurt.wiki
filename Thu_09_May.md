@@ -1,0 +1,4 @@
+- Jag har pratat en del med Daniel om vad jag behöver gör och nu har jag bättre koll på det. Jag har gjort så att man kan lägga till meddelande på sidan och ta bort sina gamla meddelande (med andra ord todo-list 😄). Även om det kändes som att jag inte behöver skriva mer ren sql kod gör jag det applikationen. Nu är sidan typ klar och jag behöver endast testa XSS och SQL-injuction och skriva tester för sidan. Jag hörde att man ska avvakta med YARD för någon anledning därför lägger jag det på paus tillfälligt.
+- Jag har inte lärt mig mycket idag. Bara lite gällande hur express och pg fungerar.
+- ingenting jag kan komma på.
+- Jag ser fram emot att kunna droppa min fina tabell med hjälp av SQL_Injuction.
