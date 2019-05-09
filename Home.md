@@ -6,6 +6,7 @@
 ### WEEK 18
 - [Mon 29 Apr](Thu_25_Apr-to-Tue_30_Apr)
 - [Tue 30 Apr](Thu_25_Apr-to-Tue_30_Apr)
+- ~Wed 1 May~
 - [Thu 2 May](Thu_02_May)
 - [Fri 3 May](Fri_03_May)
 ### WEEK 19
